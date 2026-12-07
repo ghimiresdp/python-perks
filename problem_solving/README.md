@@ -18,7 +18,6 @@ Some of the Basic Problem Solving solutions are as follows:
 4. [Median Calculation](basic/median.py)
 5. [Reverse digits of an integer](basic/reverse_digits.py)
 
-
 ## Dynamic Programming
 
 This section helps us solving advanced problems more efficiently and using more
